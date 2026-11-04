@@ -6,11 +6,11 @@ import styles from './Estilo';
 export default function Home ({ navigation }) {
 
     const usuarios = [
-        {id: '1', nome: 'Jõao' },
-        {id: '2', nome: 'Maria' },
-        {id: '3', nome: 'Pedro' },
-        {id: '4', nome: 'Ana' },
-        {id: '5', nome: 'Carlos' },
+        {id: '1', nome: 'Leite' },
+        {id: '2', nome: 'Arroz' },
+        {id: '3', nome: 'feijão' },
+        {id: '4', nome: 'Suco' },
+        {id: '5', nome: 'Bolo' },
     ];
 
     return(
@@ -18,14 +18,14 @@ export default function Home ({ navigation }) {
             
             <Text style={styles.titulo}>Bem-Vindo!</Text>
 
-            <Text style={styles.texto}>Lista de usuários: </Text>
+            <Text style={styles.label}>Lista de compras: </Text>
 
             <FlatList
                 data={usuarios}
                 keyExtractor={(item) => item.id}
                 renderItem={({ item }) => (
                     <View>
-                        <Text style={styles.label}>{item.nome}</Text>
+                        <Text style={styles.texto}>{item.nome}</Text>
                     </View>
                 )}
             />

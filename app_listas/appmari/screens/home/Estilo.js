@@ -4,7 +4,7 @@ const styles = StyleSheet.create({
         flex: 1,
         justifyContent: 'center',
         padding: 25,
-        backgroundColor: '#17527c',
+        backgroundColor: '#d3d9dd',
     },
 
     imagem: {
@@ -19,7 +19,7 @@ const styles = StyleSheet.create({
         fontWeight: 'bold',
         textAlign: 'center',
         marginBottom: 30,
-        color: '#e9ff22',
+        color: '#0b7c6d',
     },
 
     label: {
@@ -27,7 +27,7 @@ const styles = StyleSheet.create({
         fontWeight: 'bold',
         textAlign: 'center',
         marginBottom: 5,
-        color: '#ffffff',
+        color: '#0f0f0f',
     },
 
     texto: {
@@ -35,7 +35,7 @@ const styles = StyleSheet.create({
         // fontWeight: 'bold',
         textAlign: 'center',
         marginBottom: 5,
-        color: '#ffffff',
+        color: '#111111',
     },
 
     input: {

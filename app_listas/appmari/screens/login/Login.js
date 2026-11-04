@@ -1,11 +1,10 @@
 import React, { useState } from 'react';
-import { View, Text, TextInput, Button, Image, Stylesheet, Alert } from 'react-native';
+import { View, Text, TextInput, Button, Image, Alert } from 'react-native';
 
 import styles from './Estilo';
 import { verificarLogin } from '../funcaologin/funcao';
 
 export default function Login ({ navigation }) {
-
     const[usuario, setUsuario] = useState('');
     const[senha, setSenha] = useState('');
 
